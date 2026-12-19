@@ -23,5 +23,3 @@ Computer Science student at Moorpark College (AS-T, 4.0 GPA, transferring in 202
 ## Skills
 
 C++, C, JavaScript, PHP, SQL, R, Java · React/Next.js, Node.js, MySQL, Redis · Linux, Docker, Git/GitHub Actions
-
-📫 jacob@cisneros.dev
